@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моя перша HTML сторінка</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f6f9;
+            color: #222;
+        }
+        header {
+            background: #1f4e79;
+            color: #fff;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        nav {
+            background: #163a5a;
+            text-align: center;
+            padding: 10px;
+        }
+        nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+        main {
+            max-width: 800px;
+            margin: 20px auto;
+            background: #fff;
+            padding: 20px 30px;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            color: #666;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Привіт, світ!</h1>
+        <p>Це моя перша HTML сторінка з доданим текстом.</p>
+    </header>
+
+    <nav>
+        <a href="#about">Про мене</a>
+        <a href="#skills">Навички</a>
+        <a href="#contacts">Контакти</a>
+    </nav>
+
+    <main>
+        <section id="about">
+            <h2>Про мене</h2>
+            <p>Мене звати Денис Бартосевич. Я студент групи ФЕП-12с факультету електроніки та комп’ютерних технологій Львівського національного університету імені Івана Франка.</p>
+        </section>
+
+        <section id="skills">
+            <h2>Навички</h2>
+            <ul>
+                <li>Програмування мовою C</li>
+                <li>Основи Python та Flask</li>
+                <li>Робота з Git і GitHub</li>
+                <li>HTML та CSS</li>
+            </ul>
+        </section>
+
+        <section id="contacts">
+            <h2>Контакти</h2>
+            <p>Місто: Львів</p>
+            <p>GitHub: <a href="https://github.com/wyors">github.com/wyors</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Бартосевич Д.Р. Лабораторна робота №8</p>
+    </footer>
+</body>
+</html>
